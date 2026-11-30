@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z096G887VT"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-Z096G887VT');
+	</script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Book: Mastering Responsive Web Design | by Ricardo Zea</title>
+	<meta name="description" content="Book: Mastering Responsive Web Design | Ricardo Zea">
+	<meta name="author" content="Ricardo Zea">
+	<meta http-equiv="cleartype" content="on">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/book.css">
+</head>
+<body>
+	<main class="main-container">
+		<div class="color-section section-1">
+			<section class="flex-container">
+				<h3>Ricardo Zea’s book for Web Designers and&nbsp;Developers:</h3>
+				<h1>Mastering Responsive Web&nbsp;Design</h1>
+				<div class="net-mag-quote">
+					<blockquote>
+						<img src="images/NET-logo.png" alt="NET Magazine" width="256" class="net-logo">
+						<div>
+							<h1>NET Magazine says:</h1>
+							<p>“Ricardo Zea pushes your HTML and CSS skills to the limit with this book for seasoned site designers and&nbsp;devs.”</p>
+						</div>
+					</blockquote>
+					<a href="https://twitter.com/ricardozea/status/719000406060376065/photo/1?masteringrwd.com" target="_blank" title="Link opens in a new tab" >See photo on Twitter</a>
+				</div>
+			</section>
+		</div>
+		<section class="color-section section-2">
+			<div class="flex-container">
+				<div class="book-cta">
+					<a href="https://www.packtpub.com/product/mastering-responsive-web-design/9781783550234" class="link-book"><img src="images/real-book-mastering-responsive-web-design.jpg" alt="Mastering Responsive Web Design with HTML5 and CSS3"><span class="cta">Get Your Copy Now! <span class="arrow">&raquo;</span></span></a>
+				</div>
+			</div>
+		</section>
+		<section class="color-section section-3">
+			<div class="flex-container">
+				<h3>Who is this book&nbsp;for?</h3>
+				<p>Web Designers and Developer who love HTML and CSS and/or Sass.</p>
+				<p>In the spirit of good UX, my explanations are simple and to the point. Beginners and experts will see value in that. You will find a very “conversational” tone, like if we were in the same room talking shop.</p>
+				<p>In my years of mentoring in Web Design, HTML and CSS, I’ve been told many times that they way I explain things is very easy to understand. And that’s exactly what you’ll find in this book.</p>
+				<p>Here are a few excerpts from my reviews in Codementor.io:</p>
+				<blockquote>“He has taught other classes so he is fabulous at instructing and helping someone trying to&nbsp;learn!”<p>&mdash; Melissa</p></blockquote>
+				<blockquote>“[&hellip;] he even went above and beyond in mentoring me and helping me understand the "why" behind certain&nbsp;things.”<p>&mdash; Garima K.</p></blockquote>
+				<blockquote>“Ricardo is hands-down one of the best mentors I've come across. Not only does he know CSS and layout inside out but he's great at explaining implementation&nbsp;details.”<p>&mdash; Gill</p></blockquote>
+				<p>Check out the <a href="https://www.codementor.io/@ricardozea" target="_blank" title="Links opens in a new tab - Codementor.io">reviews from mentees in&nbsp;Codementor.</a></p>
+				<hr>
+				<button class="btn" onclick='window.scrollTo({top: 0, behavior: "smooth"});'>Back to Top ↑</button>
+			</div>
+		</section>
+	</main>
+	<script>window.scrollTo({top: 0, behavior: "smooth"});</script>
+	<script>
+		/*
+		  Script to display the viewport size when working on responsive stuff.
+		  Adpted to vanilla JS by: Taylor Hunt - https://codepen.io/tigt/
+		*/
+		var el = document.createElement("output");
+		document.body.append(el);
+		Object.assign(el.style, {
+		    position: "fixed",
+		    bottom: 0,
+		    right: 0,
+		    background: "black",
+		    color: "white",
+		    padding: "5px",
+		    fontSize: "11px",
+		    opacity: 0.7
+		});
+		function updateOutput() {
+		    var html = document.documentElement;
+		    el.value = html.clientWidth + " × " + html.clientHeight;
+		}
+		window.addEventListener("resize", updateOutput);
+		updateOutput();
+	</script>
+	</body>
+</html>
+
