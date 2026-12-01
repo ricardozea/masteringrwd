@@ -340,8 +340,8 @@ function Author() {
         </div>
       </div>
       <p className="mt-6 leading-relaxed text-slate-300">
-        An experienced Web &amp; UI/UX designer, mentor and educator, Ricardo has spent years
-        helping designers and developers build interfaces that adapt gracefully to any screen.
+        An experienced Sr. Web &amp; UI/UX designer, mentor and educator, Ricardo has spent countless hours
+        helping designers and developers build and design interfaces that adapt gracefully to any screen.
       </p>
       <ul className="mt-6 flex flex-wrap gap-2 lg:mt-auto lg:pt-6">
         {["Web Designer", "UI/UX Designer", "Mentor", "Educator"].map((c) => (
