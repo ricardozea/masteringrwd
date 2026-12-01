@@ -8,7 +8,7 @@ import PixelButton from "./components/PixelButton";
 const CONFIG = {
   // Book cover / photograph shown in the hero frame (portrait 3:4 works best).
   // Placeholder below — drop in your real image URL.
-  bookCoverImage: "https://placehold.co/720x960/121826/F2A922/png?text=Book+Cover+Image%0A720+x+960",
+  bookCoverImage: "/images/book.avif",
   // Ricardo Zea's portrait (square, face centred). Leave "" for the RZ monogram.
   authorImage: "",
   links: {
@@ -205,11 +205,11 @@ function BookShowcase() {
             <span>{CONFIG.book.publisher}</span>
             <WindowControls />
           </div>
-          <div className="aspect-[3/4] overflow-hidden rounded-xl border border-white/10 shadow-[0_30px_60px_-20px_rgba(0,0,0,0.9)]">
+          <div className="aspect-[15/16] overflow-hidden rounded-xl border border-white/10 shadow-[0_30px_60px_-20px_rgba(0,0,0,0.9)]">
             <img
               src={CONFIG.bookCoverImage}
               alt={`Cover of ${CONFIG.book.title} ${CONFIG.book.subtitle} by ${CONFIG.book.author}`}
-              width={720}
+              width={900}
               height={960}
               className="h-full w-full object-cover"
               draggable={false}
