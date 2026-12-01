@@ -10,7 +10,7 @@ const CONFIG = {
   // Placeholder below — drop in your real image URL.
   bookCoverImage: "/images/book.avif",
   // Ricardo Zea's portrait (square, face centred). Leave "" for the RZ monogram.
-  authorImage: "",
+  authorImage: "/images/ricardo-zea.avif",
   links: {
     // Packt Publishing purchase page — swap for the exact product URL.
     purchase: "https://www.packtpub.com/en-us/product/mastering-responsive-web-design-9781783550234",
@@ -322,6 +322,8 @@ function Author() {
               <img
                 src={CONFIG.authorImage}
                 alt={`Portrait of ${CONFIG.book.author}`}
+                width={112}
+                height={112}
                 className="h-full w-full object-cover"
                 onError={() => setFailed(true)}
               />
@@ -359,8 +361,9 @@ function CodeCard() {
   const lines: [string, string][][] = [
     [["@media", "text-[#FF8A7C]"], [" (min-width: ", "text-slate-300"], ["768px", "text-[#F2A922]"], [") {", "text-slate-300"]],
     [["  .layout", "text-[#7ED6E6]"], [" {", "text-slate-300"]],
-    [["    display", "text-slate-200"], [": ", "text-slate-400"], ["grid", "text-[#F2A922]"], [";", "text-slate-400"]],
-    [["    grid-template-columns", "text-slate-200"], [": ", "text-slate-400"], ["1fr 1fr", "text-[#F2A922]"], [";", "text-slate-400"]],
+    [["    display", "text-slate-200"], [": ", "text-slate-400"], ["flex", "text-[#F2A922]"], [";", "text-slate-400"]],
+    [["    justify-content", "text-slate-200"], [": ", "text-slate-400"], ["center", "text-[#F2A922]"], [";", "text-slate-400"]],
+    [["    align-items", "text-slate-200"], [": ", "text-slate-400"], ["center", "text-[#F2A922]"], [";", "text-slate-400"]],
     [["  }", "text-slate-300"]],
     [["}", "text-slate-300"]],
   ];
@@ -463,7 +466,7 @@ function Bento() {
             <div className="pointer-events-none absolute -right-10 -top-10 h-48 w-48 rounded-full bg-[#F2A922]/20 blur-3xl" />
             <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#F6C25C]">Author philosophy</p>
             <p className="mt-6 font-display text-2xl font-medium leading-snug text-white sm:text-3xl">
-              Learn the reasoning, and the code writes itself&mdash;on every screen size.
+              "There are no dumb questions. It's just dumb not to ask."<br />— Ricardo Zea
             </p>
             <p className="mt-6 text-sm text-slate-300">
               Immediate value for beginners and veterans alike.
