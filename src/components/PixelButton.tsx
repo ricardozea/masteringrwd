@@ -271,6 +271,7 @@ export default function PixelButton({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={ariaLabel}
+      title="Button opens a new tab ↗︎"
       onPointerEnter={track}
       onPointerMove={track}
       onPointerLeave={() => {
