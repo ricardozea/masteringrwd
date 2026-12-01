@@ -2,7 +2,7 @@
   "title": "Mastering Responsive Web Design with HTML5 and CSS3 — Ricardo Zea",
   "description": "Explore Ricardo Zea’s responsive web design book, discover its approach, author, and reader reviews, and find a direct link to purchase it.",
   "robots": {
-    "index": false
+    "index": true
   },
   "accessibility": {
     "addBypassLinks": false,
