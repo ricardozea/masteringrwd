@@ -13,7 +13,7 @@ const CONFIG = {
   authorImage: "",
   links: {
     // Packt Publishing purchase page — swap for the exact product URL.
-    purchase: "https://www.packtpub.com/",
+    purchase: "https://www.packtpub.com/en-us/product/mastering-responsive-web-design-9781783550234",
     // NET Magazine post on X.com.
     pressPost: "https://x.com/ricardozea/status/703233533582712832",
   },
@@ -31,25 +31,25 @@ const CONFIG = {
   // Placeholder reviews — replace with verified Packt reader reviews.
   reviews: [
     {
-      name: "Reader Name",
+      name: "Alex Sears",
       role: "Front-end Developer",
       rating: 5,
-      title: "Finally explains the why",
-      body: "Placeholder review. Paste a verified Packt reader review here — the layout, star rating and badge are ready for real copy.",
+      title: "This is huge!",
+      body: "This book is a great resource for people new to front-end development or seasoned veterans. He starts out slow and gives you a primer on Sass and RWD and then gets right into the meat of it. You build a couple different designs from scratch. So you really get to be a part of the whole process. Every little bit is explained. So you aren't left wondering. […]",
     },
     {
-      name: "Reader Name",
+      name: "Hugo",
       role: "Web Designer",
       rating: 5,
-      title: "A reference I keep open",
-      body: "Placeholder review. Paste a verified Packt reader review here — the layout, star rating and badge are ready for real copy.",
+      title: "I feel like I have superpowers too",
+      body: "This book makes me jump from a totally beginner with zero knowledge about the topic, to a developer with sufficient knowledge to start every project my boss ask me, […] it covers all I need to make desktop and mobile responsible designs, […] I easily could understand all the book content.",
     },
     {
-      name: "Reader Name",
+      name: "Carles",
       role: "UI/UX Designer",
       rating: 5,
-      title: "Clear, practical, no jargon",
-      body: "Placeholder review. Paste a verified Packt reader review here — the layout, star rating and badge are ready for real copy.",
+      title: "The chapter I found most useful is the one about images and video",
+      body: "This book takes responsive web design to a new level, a true professional level far away from myths and speculations. It is a complete walk through all steps you need in order to achieve true responsive design using best techniques available today. From using SASS to develop powerful CSS styles. […]",
     },
   ],
 };
@@ -97,11 +97,7 @@ function Reveal({
 
 function LogoMark({ className = "h-6 w-6" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
-      <rect x="1.5" y="1.5" width="21" height="21" rx="4" stroke="#D93829" strokeWidth="1.6" />
-      <rect x="5.5" y="5.5" width="13" height="13" rx="2.5" stroke="#F2A922" strokeWidth="1.6" />
-      <rect x="9" y="9" width="6" height="6" rx="1.2" fill="#1A8A9D" />
-    </svg>
+    <img src="/images/logo-masteringrwd.svg" alt="" width={128} height={128} className={className} />
   );
 }
 
@@ -118,7 +114,7 @@ function PrimaryButton() {
   return (
     <PixelButton
       href={CONFIG.links.purchase}
-      label="Get Your Copy Now! »"
+      label="Get Your Copy Now! ↗︎"
       ariaLabel="Get Your Copy Now! Opens the Packt Publishing purchase page in a new tab"
     />
   );
@@ -137,7 +133,7 @@ function NavBar() {
             <span className="hidden sm:inline">
               {CONFIG.book.title}
               <span className="ml-2 font-mono text-xs font-normal text-slate-400">
-                HTML5 · CSS3
+                HTML5 · CSS3 · Sass
               </span>
             </span>
           </span>
@@ -255,7 +251,7 @@ function Hero() {
           </Reveal>
 
           <Reveal delay={160}>
-            <p className="mt-5 font-mono text-xl text-[#7ED6E6] sm:text-2xl">
+            <p className="mt-5 text-xl text-[#7ED6E6] sm:text-2xl">
               <span className="text-slate-400">&lt;</span>
               {CONFIG.book.subtitle}
               <span className="text-slate-400"> /&gt;</span>
@@ -397,7 +393,7 @@ function Bento() {
       <Reveal>
         <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#7ED6E6]">Who is this book for?</p>
         <h2 className="mt-4 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl">
-          Written for people who love <span className="text-gradient">HTML, CSS and Sass</span>.
+          Written for people who love <span className="text-gradient">HTML, CSS and Sass</span>
         </h2>
       </Reveal>
 
@@ -406,10 +402,10 @@ function Bento() {
           <div className="glass relative flex h-full flex-col overflow-hidden rounded-3xl p-8 sm:p-10">
             <div className="pointer-events-none absolute -bottom-24 -left-10 h-64 w-64 rounded-full bg-[#D93829]/25 blur-3xl" />
             <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#FF9A8D]">Audience</p>
-            <h3 className="mt-4 max-w-xl font-display text-3xl font-semibold leading-tight text-white sm:text-4xl">
+            <h3 className="mt-4 font-display text-3xl font-semibold leading-tight text-white sm:text-4xl">
               For Web Designers and Developers who live in the browser.
             </h3>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-300">
+            <p className="mt-5 text-lg leading-relaxed text-slate-300">
               If you love crafting layouts with HTML, styling them with CSS and organizing it all with
               Sass, this book is your field guide to building sites that look right on every viewport.
             </p>
@@ -489,7 +485,7 @@ function Reviews() {
           <div>
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#F6C25C]">Verified reader reviews</p>
             <h2 className="mt-4 max-w-2xl font-display text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl">
-              What readers say on Packt.
+              What readers say on Packt
             </h2>
           </div>
           <div className="flex items-center gap-1 text-[#F2A922]" aria-label="Five out of five stars">
@@ -512,7 +508,7 @@ function Reviews() {
                     <Star key={s} className={`h-4 w-4 ${s < r.rating ? "" : "opacity-25"}`} />
                   ))}
                 </div>
-                <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+                <div className="mt-3 flex flex-col items-start gap-2">
                   <p className="text-sm text-white">
                     <span className="font-semibold">{r.name}</span>
                     <span className="text-slate-300"> · {r.role}</span>
@@ -521,7 +517,7 @@ function Reviews() {
                     <svg viewBox="0 0 16 16" className="h-3 w-3 text-[#7ED6E6]" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                       <path d="M3 8.5l3.2 3L13 4.5" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
-                    Verified Packt Reader
+                    Amazon Verified review
                   </span>
                 </div>
               </div>
@@ -547,7 +543,7 @@ function FinalCta() {
             <div className="relative">
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#F6C25C]">Ready to build for every screen?</p>
               <h2 className="mx-auto mt-5 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight text-white sm:text-6xl">
-                Design once. <span className="text-gradient">Respond everywhere.</span>
+                Design once. <br /> <span className="text-gradient">Respond everywhere.</span>
               </h2>
               <p className="mx-auto mt-5 max-w-xl text-lg text-slate-300">
                 Grab your copy of {CONFIG.book.title} {CONFIG.book.subtitle} and level up your HTML, CSS and Sass.

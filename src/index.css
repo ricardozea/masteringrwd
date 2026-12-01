@@ -43,7 +43,7 @@
 }
 
 @utility text-gradient {
-  background: linear-gradient(100deg, #ff7f70 0%, #f2a922 45%, #5fcbdd 100%);
+  background: linear-gradient(100deg, #DE2F1A 20%, #1D9DA8 50%, #8FA401 80%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -59,6 +59,10 @@
 .reveal.is-visible {
   opacity: 1;
   transform: none;
+}
+
+* {
+  text-wrap: pretty;
 }
 
 @keyframes float-slow {
