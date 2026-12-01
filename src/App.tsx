@@ -125,7 +125,7 @@ function PrimaryButton() {
 function NavBar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#0B0F17]/70 backdrop-blur-xl">
-      <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
+      <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
         <a href="#top" className="flex min-w-0 items-center gap-3">
           <LogoMark />
           <span className="hidden truncate font-display text-sm font-semibold tracking-tight text-white min-[480px]:inline sm:text-base">
@@ -198,14 +198,14 @@ function BookShowcase() {
       <div className="float-slow">
         <div
           ref={frameRef}
-          className="glass rounded-[28px] p-4 will-change-transform [transform-style:preserve-3d] sm:p-5"
+          className="glass rounded-[28px] p-4 will-change-transform transform-3d sm:p-5"
           style={{ transform: "perspective(1100px)" }}
         >
           <div className="flex items-center justify-between pb-3 pl-1 font-mono text-[10px] uppercase tracking-[0.18em] text-slate-400">
             <span>{CONFIG.book.publisher}</span>
             <WindowControls />
           </div>
-          <div className="aspect-[15/16] overflow-hidden rounded-xl border border-white/10 shadow-[0_30px_60px_-20px_rgba(0,0,0,0.9)]">
+          <div className="aspect-15/16 overflow-hidden rounded-xl border border-white/10 shadow-[0_30px_60px_-20px_rgba(0,0,0,0.9)]">
             <img
               src={CONFIG.bookCoverImage}
               alt={`Cover of ${CONFIG.book.title} ${CONFIG.book.subtitle} by ${CONFIG.book.author}`}
@@ -233,7 +233,7 @@ function Hero() {
       {/* Contrast scrim: keeps the headline column at AAA over the vibrant shader */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0B0F17]/75 via-[#0B0F17]/40 to-transparent"
+        className="pointer-events-none absolute inset-0 bg-linear-to-r from-[#0B0F17]/75 via-[#0B0F17]/40 to-transparent"
       />
       <div className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-14 px-5 pb-24 pt-32 sm:px-8 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-7">
@@ -316,7 +316,7 @@ function Author() {
       <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#1A8A9D]/30 blur-3xl" />
       <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#7ED6E6]">Meet the author</p>
       <div className="mt-6 flex items-center gap-5">
-        <div className="relative h-28 w-28 shrink-0 rounded-full bg-gradient-to-br from-[#D93829] via-[#F2A922] to-[#1A8A9D] p-[2px]">
+        <div className="relative h-28 w-28 shrink-0 rounded-full bg-linear-to-br from-[#D93829] via-[#F2A922] to-[#1A8A9D] p-0.5">
           <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-[#10151F]">
             {showPhoto ? (
               <img
@@ -538,11 +538,11 @@ function FinalCta() {
   return (
     <section className="mx-auto max-w-7xl px-5 pb-24 sm:px-8 sm:pb-32">
       <Reveal>
-        <div className="rounded-[32px] bg-gradient-to-br from-[#D93829] via-[#F2A922]/70 to-[#1A8A9D] p-px shadow-[0_0_80px_-20px_rgba(217,56,41,0.6)]">
+        <div className="rounded-4xl bg-linear-to-br from-[#D93829] via-[#F2A922]/70 to-[#1A8A9D] p-px shadow-[0_0_80px_-20px_rgba(217,56,41,0.6)]">
           <div className="relative overflow-hidden rounded-[31px] bg-[#0B0F17] px-6 py-16 text-center sm:px-16 sm:py-20">
             <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-[#D93829]/30 blur-3xl" />
             <div className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-[#1A8A9D]/35 blur-3xl" />
-            <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:40px_40px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
+            <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-size-[40px_40px] mask-[radial-gradient(ellipse_at_center,black,transparent_75%)]" />
             <div className="relative">
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#F6C25C]">Ready to build for every screen?</p>
               <h2 className="mx-auto mt-5 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight text-white sm:text-6xl">
