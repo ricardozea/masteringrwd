@@ -288,6 +288,7 @@ function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="See photo on X.com: NET Magazine's post about the book (opens in a new tab)"
+                title="Link opens a new tab"
                 className="mt-3 inline-flex min-h-6 items-center gap-1 rounded-sm text-sm font-semibold text-[#8FE0EE] underline decoration-[#8FE0EE]/50 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
               >
                 See photo on X.com <span aria-hidden="true">↗</span>
