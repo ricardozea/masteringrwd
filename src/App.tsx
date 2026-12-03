@@ -126,7 +126,7 @@ function NavBar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#0B0F17]/70 backdrop-blur-xl">
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
-        <a href="#top" className="flex min-w-0 items-center gap-3">
+        <a href="#top" className="flex min-w-0 items-center gap-3" aria-label="Scroll to top">
           <LogoMark />
           <span className="hidden truncate font-display text-sm font-semibold tracking-tight text-white min-[480px]:inline sm:text-base">
             <span className="sm:hidden">Mastering RWD</span>
@@ -492,7 +492,7 @@ function Reviews() {
               What readers say on Packt
             </h2>
           </div>
-          <div className="flex items-center gap-1 text-[#F2A922]" aria-label="Five out of five stars">
+          <div className="flex items-center gap-1 text-[#F2A922]" role="img" aria-label="Five out of five stars">
             {Array.from({ length: 5 }).map((_, i) => (
               <Star key={i} className="h-6 w-6" />
             ))}
