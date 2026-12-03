@@ -4,8 +4,17 @@
   "robots": {
     "index": true
   },
+  "icons": {
+    "icon": "/favicon-32x32.png"
+  },
+  "openGraph": {
+    "image": "/og-image.jpg"
+  },
   "analytics": {
     "googleAnalyticsId": "G-Z096G887VT"
+  },
+  "customScripts": {
+    "headEnd": "<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\">"
   },
   "accessibility": {
     "addBypassLinks": false,
